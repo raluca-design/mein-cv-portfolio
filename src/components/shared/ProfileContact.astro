@@ -6,7 +6,7 @@
 import { Icon } from 'astro-icon/components';
 import type { ProfileContactProps as Props } from '../../types/cv';
 
-const { email, phone, address } = Astro.props;
+const { email, phone, address, portfolio } = Astro.props;
 
 /* tel: links work best without spaces */
 const phoneHref = `tel:${phone.replace(/\s+/g, '')}`;
@@ -30,6 +30,12 @@ const phoneHref = `tel:${phone.replace(/\s+/g, '')}`;
 			<Icon name="lucide:map-pin" size={18} />
 		</span>
 		<span>{address}</span>
+	</p>
+		<p class="profile-address">
+		<span class="contact-icon" aria-hidden="true">
+			<Icon name="lucide:globe" size={18} />
+		</span>
+		<a href={portfolio}>{portfolio}</a>
 	</p>
 </div>
 

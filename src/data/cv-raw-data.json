@@ -16,15 +16,14 @@
   "person": {
     "firstName": "Raluca",
     "lastName": "Musuroi",
-    "jobTitle": "Junior Web Developer",
-    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",
-    "email": "lorem.musterfrau@email.com",
-    "phone": "+43 664 1234567",
-    "address": "Lorem ipsum 12, 8010 Graz"
+    "email": "musuroiraluca@gmail.com",
+    "portfolio": "https://musuroiraluca.wixsite.com/design-portfolio",
+    "phone": "+43 000 000",
+    "address": "8073 Feldkirchen bei Graz"
   },
   "photo": {
-    "src": "/images/me.png",
-    "alt": "Stylized avatar of Lorem Musterfrau, a woman with curly brown hair and round black glasses"
+    "src": "/images/image.png",
+    "alt": "Picture of a woman with curly brown hair and round black glasses"
   },
   "navigationElement": [
     {
@@ -50,44 +49,78 @@
       "label": "Key facts",
       "href": "#key-facts",
       "confetti": { "emojis": ["💡", "⚡️", "🗝️"], "confettiNumber": 60 }
+    },
+    {
+      "label": "Download",
+      "href": "#cv-download",
+      "confetti": { "emojis": ["💫"], "confettiNumber": 60 }
     }
   ],
   "experience": [
     {
-      "role": "Intern Web Developer",
-      "company": "Beispiel GmbH",
-      "start": "2024-03",
-      "end": "2024-08",
-      "description": "Built landing pages with HTML and CSS, and fixed small UI bugs."
+      "role": "Coding & more",
+      "company": "zam",
+      "start": "2026-10",
+      "end": "Present",
+      "description": "Intensive technical preparation program focusing on programming fundamentals, software development basics, and practical IT skills."
     },
     {
-      "role": "Retail Associate",
-      "company": "Shop AG",
-      "start": "2022-01",
-      "end": "2024-02",
-      "description": "Customer service and day-to-day team coordination."
+      "role": "UI/UX Designer",
+      "company": "Hoof&Harmony",
+      "start": "2024-01",
+      "end": "2024-03",
+      "description": "Designed the website for Hoof&Harmony from start to finish, including the user research and user testing."
+    },
+    {
+      "role": "UX Designer",
+      "company": "HP Inc.",
+      "start": "2024-09",
+      "end": "2024-12",
+      "description": "Designed intuitive workflows, user interfaces, and interactive prototypes to optimize project management processes and improve user adoption within Adobe Workfront."
+    },
+    {
+      "role": "Assistent Manager and Internal Communication Lead",
+      "company": "HP Inc.",
+      "start": "2020-01",
+      "end": "2024-12",
+      "description": "Coordinated daily operations and led internal communication strategies to align teams, streamline workflows, and improve employee engagement."
     }
   ],
   "education": [
     {
-      "degree": "Web Development Course",
-      "school": "Digitalhilfe Academy",
-      "start": "2025-01",
-      "end": "2025-06",
-      "description": "HTML, CSS, JavaScript, and building a personal CV site."
+      "degree": "UI/UX Expert",
+      "school": "Simplilearn",
+      "start": "2024-05",
+      "end": "2024-11",
+      "description": "Completed hands-on training in user research, heuristic evaluation, wireframing, interactive prototyping, and UI styling."
+    },
+    {
+      "degree": "UX Design",
+      "school": "Google",
+      "start": "2024-03",
+      "end": "2024-08",
+      "description": "Completed an end-to-end UX design program covering user research, wireframing, prototyping, and usability testing in Figma."
+    },
+    {
+      "degree": "B.A. Applied Modern Languages",
+      "school": "University of Bucharest",
+      "start": "2016-10",
+      "end": "2020-06",
+      "description": "Focused on multilingual communication, intercultural mediation, terminology, and specialized translation across English and French."
     }
   ],
-  "skills": ["HTML", "CSS", "JavaScript", "Lorem ipsum"],
-  "softSkills": ["Teamwork", "Communication", "Problem solving", "Lorem ipsum"],
+  "skills": ["Python", "SQL", "Figma", "UiPath", "Canva", "Workfront", "Jira", "Sharepoint"],
+  "softSkills": ["Teamwork", "Communication", "Problem solving", "Innovation", "Multitasking", "Logical Thinking"],
   "languages": [
-    { "name": "German", "level": "Native" },
-    { "name": "English", "level": "B2" }
+    { "name": "German", "level": "Intermediate" },
+    { "name": "English", "level": "Fluent" },
+    { "name": "French", "level": "Intermediate" },
+    { "name": "Romanian", "level": "Native" }
   ],
   "generalInformation": [
-    { "label": "Nationality", "value": "Lorem ipsum" },
-    { "label": "Birthdate", "value": "1995-06-15" },
-    { "label": "Driving license", "value": "Class B" },
-    { "label": "Status", "value": "Lorem ipsum" }
+    { "label": "Nationality", "value": "Romanian" },
+    { "label": "Birthdate", "value": "1997-03-17" },
+    { "label": "Driving license", "value": "Class B" }
   ],
   "cvDownload": {
     "heading": "Download my CV",

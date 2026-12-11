@@ -21,25 +21,26 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 	<div class="profile-intro">
 		<h1 class="profile-name">{person.firstName} {person.lastName}</h1>
 		<p class="profile-title">{person.jobTitle}</p>
-		<Card fullWidth>
-			<ProfileQuote quote={person.quote} />
-		</Card>
 	</div>
 
 	<div class="profile-row">
-		{/* TODO: compress your photo under 150 KB and set a descriptive alt in cv-raw-data.json */}
-		<img
-			class="profile-photo"
-			src={photoSrc}
-			alt={photo.alt}
-			width="160"
-			height="160"
-		/>
+    {/* TODO: compress your photo under 150 KB and set a descriptive alt in cv-raw-data.json */}
+
+    <div class="photo-gloss">
+        <img
+            class="profile-photo"
+            src={photoSrc}
+            alt={photo.alt}
+            width="160"
+            height="160"
+        />
+    </div>
 		<Card>
 			<ProfileContact
 				email={person.email}
 				phone={person.phone}
 				address={person.address}
+				portfolio={person.portfolio}
 			/>
 		</Card>
 	</div>
@@ -101,14 +102,51 @@ const photoSrc = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${photo.src.rep
 		--photo-border: var(--purple);
 
 		width: 10rem;
-		height: 10rem;
+		height: 12rem;
 		object-fit: cover;
-		border-radius: 50%;
+		border-radius: 10%;
 		border: 2px solid var(--photo-border);
 		flex-shrink: 0;
 		background: var(--purple-soft);
-	}
+		display: block;
+}
+	
+/* Glossy sticker reflection */
+.photo-gloss {
+    position: relative;
+    width: 10rem;
+    height: 12rem;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 10%;
+}
 
+.photo-gloss:hover::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 65%;
+    height: 100%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255,255,255,0.15),
+        rgba(255,255,255,0.75),
+        rgba(255,255,255,0.15),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+    pointer-events: none;
+    animation: sticker-shine 3.5s ease-in-out infinite;
+}
+
+@keyframes sticker-shine {
+    0% { left: -120%; }
+    65%, 100% { left: 150%; }
+}
 	/* Phone: photo and contact stacked, both centered */
 	@media (max-width: 40rem) {
 		.profile-row {

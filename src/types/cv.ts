@@ -23,6 +23,7 @@ export interface Person {
 	email: string;
 	phone: string;
 	address: string;
+	portfolio: string;
 }
 
 export interface Photo {

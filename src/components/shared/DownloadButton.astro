@@ -1,17 +1,50 @@
 ---
 /**
  * Download button
- *
- * Intentionally not built yet — add the HTML yourself.
- * Props come from cv-raw-data.json → cvDownload (buttonLabel + file).
  */
+import { safeDecode } from 'astro:schema';
 import type { DownloadButtonProps as Props } from '../../types/cv';
 
 const { buttonLabel, file } = Astro.props;
+const pdfHref = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${file.replace(/^\//, '')}`;
+
 ---
-<p>add your PDF download button here</p>
-<!-- Add your PDF download button here. Give it id="download-button". -->
+<a
+  id= "download-button"
+  href={pdfHref}
+  target="_blank"
+  class="download-button"
+>
+{buttonLabel}
+</a>
+
 
 <style>
-	/* Add styles */
+    #download-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+
+        background-color: #ad5305;
+        color: #ffffff;
+
+        padding: 12px 24px;
+        border: 2px solid #8c4804;
+        border-radius: 10px;
+
+        text-decoration: none;
+        font-family: system-ui, -apple-system, sans-serif;
+        font-weight: 600;
+        font-size: 16px;
+
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        transition: all 0.2s ease;
+    }
+
+    #download-button:hover {
+        background-color: #d77b3e;
+        border-color: #e88e2e;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    }
 </style>
